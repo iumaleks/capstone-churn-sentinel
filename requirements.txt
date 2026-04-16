@@ -1,7 +1,7 @@
 streamlit
 pandas
 joblib
-tensorflow
+tensorflow-cpu
 xgboost
 scikit-learn
 plotly
